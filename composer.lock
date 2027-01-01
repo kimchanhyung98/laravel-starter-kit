@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "algolia/algoliasearch-client-php",
-            "version": "4.55.0",
+            "version": "4.58.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/algolia/algoliasearch-client-php.git",
-                "reference": "c56139f8ce95165af6f0cf0939726267b02f66b3"
+                "reference": "e5b357a0528a2451c57e6353ea4cfbccaebde4e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/algolia/algoliasearch-client-php/zipball/c56139f8ce95165af6f0cf0939726267b02f66b3",
-                "reference": "c56139f8ce95165af6f0cf0939726267b02f66b3",
+                "url": "https://api.github.com/repos/algolia/algoliasearch-client-php/zipball/e5b357a0528a2451c57e6353ea4cfbccaebde4e6",
+                "reference": "e5b357a0528a2451c57e6353ea4cfbccaebde4e6",
                 "shasum": ""
             },
             "require": {
@@ -71,9 +71,9 @@
             ],
             "support": {
                 "issues": "https://github.com/algolia/algoliasearch-client-php/issues",
-                "source": "https://github.com/algolia/algoliasearch-client-php/tree/4.55.0"
+                "source": "https://github.com/algolia/algoliasearch-client-php/tree/4.58.0"
             },
-            "time": "2026-11-17T13:47:05+00:00"
+            "time": "2026-12-15T17:41:11+00:00"
         },
         {
             "name": "aws/aws-crt-php",
@@ -1139,16 +1139,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.6",
+            "version": "2.13.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2"
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
-                "reference": "2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/028e99fa327daac5d032c42c70d2f2c3eee69886",
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886",
                 "shasum": ""
             },
             "require": {
@@ -1238,7 +1238,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.6"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.9"
             },
             "funding": [
                 {
@@ -1254,7 +1254,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T23:48:40+00:00"
+            "time": "2026-12-26T16:05:29+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
